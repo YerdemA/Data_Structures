@@ -1,0 +1,15 @@
+# IDE Files
+.idea/
+*.sln.iml
+*.suo
+*.user
+
+# Build Results
+bin/
+obj/
+Debug/
+Release/
+
+# OS Files
+.DS_Store
+Thumbs.db
